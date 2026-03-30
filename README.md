@@ -1,2 +1,2 @@
-# Tugas-4-SisMik
-Simulasi Traffic Light 4 Arah - Arduino Uno
+# Tugas-4-Sistem Mikrokontroller
+Javier Anthonio Justiansah - H1H024026 - Kelas A
